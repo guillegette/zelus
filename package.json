@@ -6,7 +6,7 @@
   "main": "src/index.js",
   "dependencies": {
     "linkify-it": "2.2.0",
-    "markdown-it": "10.0.0",
+    "markdown-it": "14.2.0",
     "orderedmap": "1.1.0",
     "prosemirror-commands": "1.1.2",
     "prosemirror-history": "1.1.3",
